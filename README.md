@@ -2,16 +2,15 @@
 ######Analyzing vendor efficiency and profitability to support strategic purchasing and inventory decisions using SQL, Python, and Power BI
 
 ## Table of Contents
-Overview
-Business Problem 
-Datset 
-Tools and Technologies 
-Project Structure
-Data Cleaning and Preparation
-Exploratory Data Analysis (EDA)
-Dashboard 
-How to Run this Project
-Final Recommendation 
+##### Overview
+##### Business Problem 
+##### Datset 
+##### Tools and Technologies 
+##### Project Structure
+##### Data Cleaning and Preparation
+##### Exploratory Data Analysis (EDA)
+##### Dashboard 
+##### Final Recommendation 
 
 
 # Overview
@@ -73,7 +72,17 @@ Research Questions and Key Findings
    High Vendors: Mean Margin =31.17%
    Low Vendor: Mean Margin=41.55%
 6. Hypothesis Testing: Statistically significant difference in profit margins-- distinct vendor strategies
-7. 
+
+# Dashboard
+<img width="1152" height="635" alt="image" src="https://github.com/user-attachments/assets/5b2756f2-1425-4f42-a2c5-006d6a76875f" />
+
+# Final Recommendation
+  Diversify vendor base to reduce risk
+  Optimize bulk order strategies 
+  Reprice slow-moving, high margin brands
+  Clean unsold inventroy strategically
+  Imporve marketing for underperfroming vendors
+  
 
   
   
